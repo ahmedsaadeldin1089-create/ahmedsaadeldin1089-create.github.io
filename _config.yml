@@ -1,0 +1,6 @@
+title: Ahmed SaadElDeen
+description: Personal website built with GitHub Pages and Jekyll
+theme: jekyll-theme-cayman
+url: "https://ahmedsaadeldin.github.io"
+baseurl: ""
+markdown: kramdown
